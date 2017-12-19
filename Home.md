@@ -6,15 +6,15 @@
 
 # Ansible/AWS Pain
 
-## AWS Modules:
+### AWS Modules:
 * You were just wrapping up the story and discover an unsupported field you need
 * You end up needing to manually enforce idempotence all over the place
 
-## God repo:
+### God repo:
 * As it grows, finding things becomes more difficult/forgetting things becomes easier
 * The context switch is annoying at best. At worst, it increases the probability of things not “lining up"
 
-## Execution
+### Execution
 * Failure results in a half deployed thing
 * Deletion isn’t free
 
