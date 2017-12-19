@@ -2,7 +2,7 @@
 
 * Ansible can help you provision and manage servers. CloudFormation can not.
 * Ansible is potentially useful in any environment, on any platform. CloudFormation is not.
-* Ansible is an awkward tool for use in configuring AWS services. CloudFormation is not. <-- jokes?
+* Ansible is an awkward tool for use in configuring AWS services. CloudFormation is not.
 
 # Ansible/AWS Pain
 
