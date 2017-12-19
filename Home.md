@@ -11,6 +11,7 @@
 ### AWS Modules:
 * You were just wrapping up the story and discover an unsupported field you need
 * You end up needing to manually enforce idempotence all over the place
+* Always needing to get on the newest bleeding edge Ansible dev branch
 
 ### God repo:
 * As it grows, finding things becomes more difficult/forgetting things becomes easier
