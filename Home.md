@@ -35,5 +35,5 @@
 
 * Can’t delete dependencies, not even if you really really want to
 * Manually deleting a stack resource can have strange consequences
-* Documentation is kind of meh
+* [Documentation](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-template-resource-type-ref.html) is kind of meh
 * Templating is weak compared to Jinja
