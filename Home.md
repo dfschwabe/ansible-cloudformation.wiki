@@ -29,7 +29,7 @@
 * Always Idempotent
 * Super up to date with AWS APIs
 * Free diagrams
-* [Reverse engineer from existing](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-using-cloudformer.html) (still kind of beta-ish)
+* [Reverse engineer from existing](http://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/cfn-using-cloudformer.html) (beta)
 
 # CF Drawbacks
 
